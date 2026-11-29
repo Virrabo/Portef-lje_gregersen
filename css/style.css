@@ -466,3 +466,25 @@ button.knapp {
   cursor: pointer;
 }
 
+/* ---------- Bunnmeny ---------- */
+footer nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+  margin-top: 0.75rem;
+}
+
+footer nav a {
+  padding: 0.5rem 0.25rem;
+  border: none;
+  border-radius: 0;
+  background: none;
+  color: var(--farge-aksent);
+  text-decoration: underline;
+}
+
+footer nav a:hover {
+  background: none;
+  color: var(--farge-hover);
+}
